@@ -1,4 +1,5 @@
 //https://leetcode.com/problems/search-a-2d-matrix/submissions/2207659831/
+// isme colindex and rowindex isiliye use kiya because condition di thi ki 1st element last col element se bada hoga
 
 class Solution {
     public boolean searchMatrix(int[][] matrix, int target) {
